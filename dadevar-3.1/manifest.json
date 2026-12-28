@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "داده‌ور ",
+  "version": "3.1.0",
+  "description": "همیار معامله‌گر: پنل نماد سایت بورس را خوانا و قابل تنظیم می‌کند. غیررسمی و بدون جمع‌آوری داده.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://tsetmc.com/*",
+        "*://*.tsetmc.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
